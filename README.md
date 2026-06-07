@@ -204,7 +204,7 @@ install.packages(c("readr", "tidyverse", "dplyr", "forecast", "tseries", "ggplot
    - Rename each downloaded file to match: `year_2012.csv`, `year_2013.csv`, ... `year_2020.csv`
 
    **Option B — Google Drive (pre-processed, ready to use):**
-   - Download all files directly from [this Google Drive folder](https://drive.google.com/drive/folders/1TVWzf29E9BD0Y8DMFIUeaw07p4lIadv2?usp=drive_link)
+   - Download all files directly from [this Google Drive folder]([https://drive.google.com/drive/folders/1TVWzf29E9BD0Y8DMFIUeaw07p4lIadv2?usp=drive_link](https://drive.google.com/drive/folders/1TVWzf29E9BD0Y8DMFIUeaw07p4lIadv2?usp=sharing))
    - Files are already named and formatted correctly
 
    In both cases, place all downloaded files inside a `dataset/` folder in the same directory as the `.Rmd` file.
